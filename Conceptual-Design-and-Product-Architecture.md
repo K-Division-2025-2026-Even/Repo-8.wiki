@@ -26,3 +26,10 @@ Table 1: List of all identified functions
 
 ![fn cluster](https://github.com/user-attachments/assets/2948cb98-0877-4739-afb6-5c498fc666d9)
 
+## 2.4 Sub Systems Identified
+
+Gripper / End Effector Unit  
+Conveyor / Transfer Unit  
+Alignment Mechanism  
+Control / Interface Unit  
+Frame / Casing Structure
