@@ -25,3 +25,76 @@ There is a need for a low-cost stacking machine that can stack objects efficient
 | 18 | What environment will it operate in? | Workshops or industries | Constraint |
 | 19 | What is the final expected outcome? | Faster and safer stacking process | Objective |
 | 20 | What is the estimated cost? | Low to moderate cost for prototype | Constraint |
+
+
+## 1.2 Basic Survey and Requirements
+
+Table 2: Observation from a literature survey
+
+| Sl.No | Observation from Surveys | Requirements |
+|------|--------------------------|--------------|
+| 1 | Manual stacking requires high labor effort | Machine should reduce manual labor |
+| 2 | Workers face difficulty in stacking heavy boxes | Machine should stack boxes automatically |
+| 3 | Improper stacking may cause damage to materials | Machine should stack boxes in an organized manner |
+| 4 | Time taken for manual stacking is high | Machine should improve efficiency and speed |
+| 5 | Safety risks during manual handling | Machine should provide safe operation |
+
+---
+
+## 1.3 Identifying Client's Objectives
+
+Step 1: Prepare a list of design objectives
+
+Table 3: Objectives identified
+
+| Sl.No | Objectives |
+|------|------------|
+| 01 | Machine should be fully automatic |
+| 02 | Machine should be lightweight |
+| 03 | Machine should be economical and low cost |
+| 04 | Machine should be eco-friendly |
+| 05 | Machine should be portable and compact |
+| 06 | Machine should be easy to operate and maintain |
+
+Problem definition version 1.1 :-
+
+Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate which can stack boxes or materials in an organized manner.
+
+---
+
+## 1.4 Identify Constraints
+
+Step 1: Prepare a list of design constraints
+
+Table 4: Identified Constraints
+
+| Sl.No | Constraints |
+|------|-------------|
+| 01 | Budget should not exceed Rs. 50,000 |
+| 02 | Machine should handle one box at a time |
+| 03 | Machine size should be limited to 3ft x 3ft x 4ft |
+| 04 | Machine should be developed within 3 months |
+
+Problem definition version 1.2 :-
+
+Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should stack boxes one at a time, be compact within the dimensions 3ft x 3ft x 4ft and should be developed under a budget of Rs. 50,000 within 3 months.
+
+---
+
+## 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+Table 5: Identified Functions
+
+| Sl.No | Functions |
+|------|-----------|
+| 01 | Consume electrical power as the energy source |
+| 02 | Receive boxes or materials from the input conveyor |
+| 03 | Detect position of boxes using sensors |
+| 04 | Pick and place boxes at the stacking location |
+| 05 | Arrange boxes in a proper stacked order |
+
+Problem definition version 1.3 :-
+
+Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should be compact within the dimensions 3ft x 3ft x 4ft, developed under a budget of Rs. 50,000 within 3 months, and should receive boxes from an input conveyor, detect their position and stack them properly in an organized manner.
