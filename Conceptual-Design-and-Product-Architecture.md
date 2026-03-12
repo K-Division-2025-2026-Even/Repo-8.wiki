@@ -33,3 +33,7 @@ Conveyor / Transfer Unit
 Alignment Mechanism  
 Control / Interface Unit  
 Frame / Casing Structure
+
+## 2.5 Morphological Chart
+<img width="1536" height="1024" alt="morphological chart" src="https://github.com/user-attachments/assets/2cda83ac-fef0-4aa8-aee0-d67aecde9954" />
+
