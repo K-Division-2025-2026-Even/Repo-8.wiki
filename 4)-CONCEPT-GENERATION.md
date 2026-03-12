@@ -1,24 +1,6 @@
 4.1 Establishing functions
-{
-  "Project": "Stacking Machine Analysis",
-  "Functions": [
-    {
-      "id": 1,
-      "user_need": "Sheet Loading",
-      "designer_function": "Intake of paper sheet",
-      "status": "Requirement"
-    },
-    {
-      "id": 2,
-      "user_need": "Information Transfer",
-      "designer_function": "Manual input of text",
-      "status": "Requirement"
-    },
-    {
-      "id": 3,
-      "user_need": "Content Creation",
-      "designer_function": "Writing of the text",
-      "status": "Requirement"
-    }
-  ]
-}
+| Team 2 | Functions from user perspective | Functions from designer perspective |
+| :--- | :--- | :--- |
+| 1 | Feeding of the paper | Intake of paper sheet |
+| 2 | Inputting the message/data | Manual input of the text |
+| 3 | Writing of the given text | Writing of the text |
