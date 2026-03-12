@@ -70,14 +70,14 @@ Table 4: Identified Constraints
 
 | Sl.No | Constraints |
 |------|-------------|
-| 01 | Budget should not exceed Rs. 50,000 |
+| 01 | Budget should not exceed Rs. 5000 |
 | 02 | Machine should handle one box at a time |
 | 03 | Machine size should be limited to 3ft x 3ft x 4ft |
 | 04 | Machine should be developed within 3 months |
 
 Problem definition version 1.2 :-
 
-Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should stack boxes one at a time, be compact within the dimensions 3ft x 3ft x 4ft and should be developed under a budget of Rs. 50,000 within 3 months.
+Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should stack boxes one at a time, be compact within the dimensions 3ft x 3ft x 4ft and should be developed under a budget of Rs. 5000 within 3 months.
 
 ---
 
@@ -97,4 +97,4 @@ Table 5: Identified Functions
 
 Problem definition version 1.3 :-
 
-Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should be compact within the dimensions 3ft x 3ft x 4ft, developed under a budget of Rs. 50,000 within 3 months, and should receive boxes from an input conveyor, detect their position and stack them properly in an organized manner.
+Design an automatic stacking machine that is lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable and easy to operate. Machine should be compact within the dimensions 3ft x 3ft x 4ft, developed under a budget of Rs. 5000 within 3 months, and should receive boxes from an input conveyor, detect their position and stack them properly in an organized manner.
