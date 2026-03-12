@@ -22,3 +22,19 @@
 |   | Portability | -5 | Large and heavy structure makes it difficult to move. |
 |   | Use of Standard Parts | 5 | Requires additional special parts and components. |
 |   | Cost | -9 | Higher cost due to additional equipment and maintenance. |
+
+
+
+
+## PUGH CHART
+
+| Design Objectives       | Weights | Belt Conveyor System | Roller Conveyor | Screw Conveyor |
+|------------------------|---------|----------------------|-----------------|----------------|
+| Safety                 | 8       | ++                   | Datum           | -              |
+| Ease of use            | 9       | +                    | Datum           | -              |
+| Portability            | 5       | +                    | Datum           | 0              |
+| Use of standard parts  | 5       | +                    | Datum           | -              |
+| Cost                   | 9       | 0                    | Datum           | -              |
+| *Score (+)*          |         | 31                   | 0               | 5              |
+| *Score (-)*          |         | 0                    | 0               | -22            |
+| *Total*              |         | 31                   | 0               | -17            |
