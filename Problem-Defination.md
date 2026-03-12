@@ -3,7 +3,7 @@ There is a need for a low-cost stacking machine that can stack objects efficient
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>Stacking Machine – Objectives, Functions, and Constraints</h2>
+<!--StartFragment--><html><head></head><body><h2>Objectives, Functions, and Constraints</h2>
 Sl No | Question | Answer | Category
 -- | -- | -- | --
 1 | What is the purpose of the stacking machine? | To automatically stack products in an organized way | Objective
