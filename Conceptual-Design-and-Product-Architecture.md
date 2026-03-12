@@ -17,3 +17,12 @@ Table 1: List of all identified functions
 | 11 | Move stacking platform for next box |
 | 12 | Release the box after stacking |
 | 13 | Indicate process completion |
+
+2.2 Function tree
+
+![fn tree](https://github.com/user-attachments/assets/ca597a02-b9a7-4c97-8219-5908be5dc3a1)
+ 
+2.3 Function Cluster
+
+![fn cluster](https://github.com/user-attachments/assets/2948cb98-0877-4739-afb6-5c498fc666d9)
+
