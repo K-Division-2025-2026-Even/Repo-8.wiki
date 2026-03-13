@@ -1,30 +1,65 @@
-A[STACKING MACHINE]
+digraph StackingMachine {
 
-A --> B[Power & Actuation]
-A --> C[Lifting Mechanism]
-A --> D[Material Handling]
-A --> E[Gripping / Holding]
-A --> F[Control System & Interface]
+node [shape=box];
 
-B --> B1[Electric motor]
-B --> B2[Hydraulic actuators]
-B --> B3[Pneumatic actuators]
+A [label="STACKING MACHINE"];
 
-C --> C1[Hydraulic cylinder]
-C --> C2[Screw jack]
-C --> C3[Chain drive]
-C --> C4[Rack and pinion]
+B [label="Power & Actuation"];
+C [label="Lifting Mechanism"];
+D [label="Material Handling"];
+E [label="Gripping / Holding"];
+F [label="Control System & Interface"];
 
-D --> D1[Conveyor belt]
-D --> D2[Roller conveyor]
-D --> D3[Robotic arm]
-D --> D4[Sliding tray]
+A -> B;
+A -> C;
+A -> D;
+A -> E;
+A -> F;
 
-E --> E1[Mechanical gripper]
-E --> E2[Vacuum suction]
-E --> E3[Magnetic gripper]
-E --> E4[Clamp system]
+B1 [label="Electric motor"];
+B2 [label="Hydraulic actuators"];
+B3 [label="Pneumatic actuators"];
 
-F --> F1[Manual switch / panel]
-F --> F2[PLC / MCU control]
-F --> F3[Remote control]
+B -> B1;
+B -> B2;
+B -> B3;
+
+C1 [label="Hydraulic cylinder"];
+C2 [label="Screw jack"];
+C3 [label="Chain drive"];
+C4 [label="Rack and pinion"];
+
+C -> C1;
+C -> C2;
+C -> C3;
+C -> C4;
+
+D1 [label="Conveyor belt"];
+D2 [label="Roller conveyor"];
+D3 [label="Robotic arm"];
+D4 [label="Sliding tray"];
+
+D -> D1;
+D -> D2;
+D -> D3;
+D -> D4;
+
+E1 [label="Mechanical gripper"];
+E2 [label="Vacuum suction"];
+E3 [label="Magnetic gripper"];
+E4 [label="Clamp system"];
+
+E -> E1;
+E -> E2;
+E -> E3;
+E -> E4;
+
+F1 [label="Manual switch / panel"];
+F2 [label="PLC / MCU control"];
+F3 [label="Remote control"];
+
+F -> F1;
+F -> F2;
+F -> F3;
+
+}
