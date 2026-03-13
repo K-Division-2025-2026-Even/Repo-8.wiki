@@ -1,4 +1,4 @@
-## STACKING MACHINE
+5.2 STACKING MACHINE
 
 | Power & Actuation | Lifting Mechanism | Material Handling | Gripping / Holding | Control System & Interface |
 |-------------------|-------------------|-------------------|--------------------|-----------------------------|
