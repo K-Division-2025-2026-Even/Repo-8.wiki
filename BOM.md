@@ -2,8 +2,8 @@
 
 | Sl. No. | Part Name / Drawing | Person Responsible | Material | Specification | Qty | Fabrication Process |
 |---|---|---|---|---|---|---|
-| 1 | Base Frame | Raghavendra | Mild Steel / Acrylic | 200mm × 120mm | 1 | Laser Cutting |
-| 2 | Wheel | Aditya | Rubber + Plastic | D = 50mm, Width = 30mm | 4 | Ready-made |
+| 1 | Base Frame | Raghavendra | Mild Steel / Acrylic | 150mm x 200m | 1 | Laser Cutting |
+| 2 | Wheel | Aditya | Rubber + Plastic | D = 65mm , W = 20mm | 4 | Ready-made |
 | 3 | Shaft Plate (40×30) | Aishwarya | Mild Steel | 40mm × 30mm, d = 5mm holes | 2 | Laser Cutting |
 | 4 | Shaft Plate (25×25) | Supreet | Mild Steel | 25mm × 25mm | 2 | Laser Cutting |
 | 5 | Link Arm (120mm) | Seema | Aluminium | Length = 120mm | 1 | 3D Printing |
