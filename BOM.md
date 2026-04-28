@@ -20,6 +20,6 @@
 | 18 | Power Supply | Aishwarya | SMPS | 12V motors + 5V logic | 1 | Ready-made |
 | 19 | Breadboard | Team | Plastic | Standard breadboard | 1 | Ready-made |
 | 20 | Jumper Wires | Team | Copper | Male-Male / Male-Female | As required | Ready-made |
-| 21 | Interconnectors | Team | Metal | Height = 5.9mm, d = 4.9mm | As required | Ready-made |
+| 21 | Interconnectors | Team | Metal | Height = 5.9mm, d = 4.9mm | As required | 3D printing |
 | 22 | Nuts, Bolts and Screws | Team | Steel | as required | As required | Ready-made |
 | 10 | ULN2003 Driver | Supreet | Electronic | Stepper Driver Module | 1 | Ready-made |
