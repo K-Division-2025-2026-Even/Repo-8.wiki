@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | 1 | Base Frame | Raghavendra | Mild Steel / Acrylic | 200mm × 150mm | 1 | Laser Cutting |
 | 2 | Wheel | Aditya | Rubber + Plastic | D = 65mm, Width = 20mm | 4 | Ready-made |
-| 3 | Gripper Holder | Aishwarya | Aluminium | L = 23mm, W = 60mm, T = 10mm, 4 holes (d = 10mm) | 1 | Machining / Drilling |
+| 3 | Gripper Holder | Aishwarya | Aluminium | L = 23mm, W = 60mm, T = 10mm, 4 holes (d = 10mm) | 1 | Laser cutting |
 | 4 | Shaft Plate (25×25) | Supreet | Mild Steel | 25mm × 25mm | 2 | Laser Cutting |
 | 5 | Motor Holder | Aishwarya | Mild Steel | 2 holes (d = 10mm) | 1 | Laser Cutting |
 | 6 | DC Motor (12V) | Aditya | Electrical | 12V DC Gear Motor | 4 | Ready-made |
