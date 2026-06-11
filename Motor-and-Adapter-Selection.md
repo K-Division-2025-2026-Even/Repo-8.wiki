@@ -1,0 +1,20 @@
+# 7.1 MOTOR SIZING CALCULATIONS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 7.2 ADAPTER CALCULATIONS:
